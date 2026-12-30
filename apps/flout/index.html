@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en" class="dark" suppressHydrationWarning>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Flout — messaging, frosted</title>
+    <meta
+      name="description"
+      content="Flout is a fast, secure, frosted-glass messenger. Chat, share any file offline or online, and place voice and video calls."
+    />
+    <meta property="og:title" content="Flout — messaging, frosted" />
+    <meta
+      property="og:description"
+      content="Flout is a fast, secure, frosted-glass messenger. Chat, share any file offline or online, and place voice and video calls."
+    />
+    <meta name="theme-color" content="#1a2e44" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Flout" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <script>
+      try {
+        if (localStorage.getItem('flout-theme') === 'light') {
+          document.documentElement.classList.remove('dark');
+          document.querySelector('meta[name="theme-color"]')?.setAttribute('content', '#c7d5df');
+        }
+      } catch (e) {}
+    </script>
+  </head>
+  <body class="flout-bg min-h-screen">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "id": "47m5w5zfl8",
+  "accessMode": "external",
+  "integrationSettings": {
+    "email": {
+      "fromName": "Flout Security"
+    }
+  },
+  "envVars": {
+    "ZITE_GIPHY_API_KEY": {
+      "description": "GIPHY API key used to search and send GIFs in Flout chats"
+    }
+  }
+}

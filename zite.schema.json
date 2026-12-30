@@ -1,0 +1,495 @@
+{
+  "tables": [
+    {
+      "id": "t6yHGhufxJt",
+      "sdkName": "profiles",
+      "name": "Profiles",
+      "primaryFieldId": "f9EGfkRUvu8",
+      "fields": [
+        {
+          "id": "f9EGfkRUvu8",
+          "sdkName": "displayName",
+          "definition": {
+            "name": "Display Name",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fiwNsSqgrQ2",
+          "sdkName": "user",
+          "definition": {
+            "name": "User",
+            "type": "user",
+            "template": {
+              "internalOnly": false,
+              "allowMultiple": false,
+              "deleteRowWhenUserDeleted": true
+            }
+          }
+        },
+        {
+          "id": "fpaavwoeBJh",
+          "sdkName": "username",
+          "definition": {
+            "name": "Username",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "f8ns2xxYfuV",
+          "sdkName": "bio",
+          "definition": {
+            "name": "Bio",
+            "type": "long_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fc7Q8XbDnRm",
+          "sdkName": "avatarUrl",
+          "definition": {
+            "name": "Avatar URL",
+            "type": "url",
+            "template": {}
+          }
+        },
+        {
+          "id": "fwwCQ2FK9ds",
+          "sdkName": "lastSeen",
+          "definition": {
+            "name": "Last Seen",
+            "type": "datetime",
+            "template": {
+              "timezone": "",
+              "dateFormat": "local",
+              "timeFormat": "12h",
+              "displayTimeZone": false
+            }
+          }
+        },
+        {
+          "id": "fneEii4fpbG",
+          "sdkName": "emailAlerts",
+          "definition": {
+            "name": "Email Alerts",
+            "type": "checkbox",
+            "template": {
+              "defaultValue": true
+            }
+          }
+        },
+        {
+          "id": "f1YajBxjT6M",
+          "sdkName": "showLastSeen",
+          "definition": {
+            "name": "Show Last Seen",
+            "type": "checkbox",
+            "template": {
+              "defaultValue": true
+            }
+          }
+        },
+        {
+          "id": "fiSVjS4AVxH",
+          "sdkName": "readReceipts",
+          "definition": {
+            "name": "Read Receipts",
+            "type": "checkbox",
+            "template": {
+              "defaultValue": true
+            }
+          }
+        },
+        {
+          "id": "fjkKLajqz5Q",
+          "sdkName": "details",
+          "definition": {
+            "name": "Details",
+            "type": "long_text",
+            "template": {}
+          }
+        }
+      ]
+    },
+    {
+      "id": "t69SotL7rTT",
+      "sdkName": "conversations",
+      "name": "Conversations",
+      "primaryFieldId": "fjRkWJ4eUHW",
+      "fields": [
+        {
+          "id": "fjRkWJ4eUHW",
+          "sdkName": "title",
+          "definition": {
+            "name": "Title",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fqCJTv9WUCk",
+          "sdkName": "kind",
+          "definition": {
+            "name": "Kind",
+            "type": "single_select",
+            "template": {
+              "options": [
+                {
+                  "value": "5MRr",
+                  "label": "Direct",
+                  "color": "purple"
+                },
+                {
+                  "value": "9jQk",
+                  "label": "Group",
+                  "color": "orange"
+                }
+              ],
+              "disableColors": false
+            }
+          }
+        },
+        {
+          "id": "f3WZfLMiUN8",
+          "sdkName": "members",
+          "definition": {
+            "name": "Members",
+            "type": "user",
+            "template": {
+              "internalOnly": false,
+              "allowMultiple": true,
+              "deleteRowWhenUserDeleted": false
+            }
+          }
+        },
+        {
+          "id": "f1HFJZ6b4Sc",
+          "sdkName": "lastMessagePreview",
+          "definition": {
+            "name": "Last Message Preview",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fcVWuZCpnds",
+          "sdkName": "lastMessageAt",
+          "definition": {
+            "name": "Last Message At",
+            "type": "datetime",
+            "template": {
+              "timezone": "",
+              "dateFormat": "local",
+              "timeFormat": "12h",
+              "displayTimeZone": false
+            }
+          }
+        },
+        {
+          "id": "fsFdSoK2rPx",
+          "sdkName": "messages",
+          "definition": {
+            "name": "Messages",
+            "type": "linked_record",
+            "template": {
+              "tableId": "thHiRjZjpGD",
+              "isInverse": true,
+              "allowMultiple": true,
+              "inverseFieldId": "f5mbmSqqbGu"
+            }
+          }
+        },
+        {
+          "id": "fuyKiE4hLc6",
+          "sdkName": "readState",
+          "definition": {
+            "name": "Read State",
+            "type": "long_text",
+            "template": {}
+          }
+        }
+      ]
+    },
+    {
+      "id": "thHiRjZjpGD",
+      "sdkName": "messages",
+      "name": "Messages",
+      "primaryFieldId": "fnkvanQa4Zd",
+      "fields": [
+        {
+          "id": "fnkvanQa4Zd",
+          "sdkName": "body",
+          "definition": {
+            "name": "Body",
+            "type": "long_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "f5mbmSqqbGu",
+          "sdkName": "conversation",
+          "definition": {
+            "name": "Conversation",
+            "type": "linked_record",
+            "template": {
+              "tableId": "t69SotL7rTT",
+              "isInverse": false,
+              "allowMultiple": true,
+              "inverseFieldId": "fsFdSoK2rPx"
+            }
+          }
+        },
+        {
+          "id": "fthkRvsSYGz",
+          "sdkName": "sender",
+          "definition": {
+            "name": "Sender",
+            "type": "user",
+            "template": {
+              "internalOnly": false,
+              "allowMultiple": false,
+              "deleteRowWhenUserDeleted": false
+            }
+          }
+        },
+        {
+          "id": "foqWfAdzGVW",
+          "sdkName": "fileUrl",
+          "definition": {
+            "name": "File URL",
+            "type": "url",
+            "template": {}
+          }
+        },
+        {
+          "id": "fce4b8Kh7XE",
+          "sdkName": "fileName",
+          "definition": {
+            "name": "File Name",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "foZJw2YJh7q",
+          "sdkName": "fileSize",
+          "definition": {
+            "name": "File Size",
+            "type": "number",
+            "template": {
+              "numberFormat": "local",
+              "decimalPlaces": 1
+            }
+          }
+        },
+        {
+          "id": "foEetH4NVWK",
+          "sdkName": "fileType",
+          "definition": {
+            "name": "File Type",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "f8XzEWxczXt",
+          "sdkName": "sentAt",
+          "definition": {
+            "name": "Sent At",
+            "type": "created_at",
+            "template": {
+              "timezone": "",
+              "dateFormat": "local",
+              "timeFormat": "12h",
+              "displayTimeZone": false
+            }
+          }
+        },
+        {
+          "id": "f21bS8wZyBw",
+          "sdkName": "kind",
+          "definition": {
+            "name": "Kind",
+            "type": "single_select",
+            "template": {
+              "options": [
+                {
+                  "value": "azEn",
+                  "label": "Text",
+                  "color": "purple"
+                },
+                {
+                  "value": "rDwn",
+                  "label": "Sticker",
+                  "color": "orange"
+                },
+                {
+                  "value": "c1SP",
+                  "label": "GIF",
+                  "color": "blue"
+                },
+                {
+                  "value": "7SR3",
+                  "label": "File",
+                  "color": "gray"
+                }
+              ],
+              "disableColors": false
+            }
+          }
+        },
+        {
+          "id": "f12h5iDjd1J",
+          "sdkName": "replyTo",
+          "definition": {
+            "name": "Reply To",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fdUsJs317jo",
+          "sdkName": "reactions",
+          "definition": {
+            "name": "Reactions",
+            "type": "long_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fm8vXVQ3PVD",
+          "sdkName": "edited",
+          "definition": {
+            "name": "Edited",
+            "type": "checkbox",
+            "template": {}
+          }
+        },
+        {
+          "id": "fduFfNB9NDs",
+          "sdkName": "callData",
+          "definition": {
+            "name": "Call Data",
+            "type": "long_text",
+            "template": {}
+          }
+        }
+      ]
+    },
+    {
+      "id": "t4qzMpRyeoe",
+      "sdkName": "securityEvents",
+      "name": "Security Events",
+      "primaryFieldId": "ftFxuggeK1V",
+      "fields": [
+        {
+          "id": "ftFxuggeK1V",
+          "sdkName": "title",
+          "definition": {
+            "name": "Title",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fsUeCiSKmqC",
+          "sdkName": "user",
+          "definition": {
+            "name": "User",
+            "type": "user",
+            "template": {
+              "internalOnly": false,
+              "allowMultiple": false,
+              "deleteRowWhenUserDeleted": false
+            }
+          }
+        },
+        {
+          "id": "f5Qa2Vch3n1",
+          "sdkName": "kind",
+          "definition": {
+            "name": "Kind",
+            "type": "single_select",
+            "template": {
+              "options": [
+                {
+                  "value": "eFRC",
+                  "label": "Sign-in",
+                  "color": "purple"
+                },
+                {
+                  "value": "uqvW",
+                  "label": "New device",
+                  "color": "orange"
+                },
+                {
+                  "value": "eH39",
+                  "label": "Profile change",
+                  "color": "blue"
+                },
+                {
+                  "value": "pXN5",
+                  "label": "Settings change",
+                  "color": "gray"
+                }
+              ],
+              "disableColors": false
+            }
+          }
+        },
+        {
+          "id": "fxjawMkbjVA",
+          "sdkName": "details",
+          "definition": {
+            "name": "Details",
+            "type": "long_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "feo2hqMTBpD",
+          "sdkName": "deviceId",
+          "definition": {
+            "name": "Device Id",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fgNTLPsGEWk",
+          "sdkName": "device",
+          "definition": {
+            "name": "Device",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fdauvQVocb1",
+          "sdkName": "read",
+          "definition": {
+            "name": "Read",
+            "type": "checkbox",
+            "template": {}
+          }
+        },
+        {
+          "id": "f69sHY2MdKa",
+          "sdkName": "createdAt",
+          "definition": {
+            "name": "Created At",
+            "type": "created_at",
+            "template": {
+              "timezone": "",
+              "dateFormat": "local",
+              "timeFormat": "12h",
+              "displayTimeZone": false
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

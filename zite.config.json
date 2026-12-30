@@ -1,0 +1,23 @@
+{
+  "runtime": "start",
+  "project": {
+    "name": "Flout",
+    "basePublicIdentifier": "fb6f37126c210cf3"
+  },
+  "integrations": {
+    "email": {
+      "type": "email",
+      "connectionId": "svc_607945",
+      "provider": "outlookEmail"
+    },
+    "github": {
+      "type": "github",
+      "connectionId": "svc_607888"
+    }
+  },
+  "envVars": {
+    "ZITE_GIPHY_API_KEY": {
+      "description": "GIPHY API key used to search and send GIFs in Flout chats"
+    }
+  }
+}
